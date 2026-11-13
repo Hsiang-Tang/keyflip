@@ -2,7 +2,7 @@
 
 keyflip is a Zhuyin (Bopomofo) input method. You type Chinese and English in one
 stream, with no Shift or CapsLock toggling. This file is the single source of
-project rules; `CLAUDE.md` only imports it.
+project rules.
 
 The project follows spec-driven development (SDD): the specification is the source
 of truth, the plan and tasks derive from it, and code derives from the tasks.
